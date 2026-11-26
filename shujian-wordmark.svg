@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="64" viewBox="0 0 228 64" fill="none">
+  <defs>
+    <linearGradient id="bars" x1="18" y1="39" x2="43" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3559D9" />
+      <stop offset="1" stop-color="#10C8C1" />
+    </linearGradient>
+  </defs>
+  <path d="M5 32C12.2 20.2 21.4 14.5 32 14.5S51.8 20.2 59 32C51.8 43.8 42.6 49.5 32 49.5S12.2 43.8 5 32Z" stroke="#12315A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="18" y="31" width="7" height="9" rx="2.5" fill="url(#bars)" />
+  <rect x="28.5" y="26" width="7" height="14" rx="2.5" fill="url(#bars)" />
+  <rect x="39" y="20.5" width="7" height="19.5" rx="2.5" fill="url(#bars)" />
+  <text x="78" y="43" font-family="Inter, 'Avenir Next', 'Segoe UI', sans-serif" font-size="30" font-weight="750" letter-spacing="-0.8">
+    <tspan fill="#12315A">Data</tspan><tspan fill="#11BFC3">Mind</tspan>
+  </text>
+</svg>
